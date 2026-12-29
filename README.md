@@ -1,7 +1,17 @@
-# My First ICT Lab
+# ICT Lab Portfolio
 
-This repository contains my ICT lab assignments.
+**Registration Number:** 2026-CE-77
 
-- MS Word
-- MS Excel
+## Introduction
+This repository contains my ICT lab assignments and practical work
+
+## Lab Tasks
+- MS Word - Lab Task 1
+- MS Excel - Lab Task 2
+- Snap Programming - Lab Task 3
+
+## Tools Used
+- Microsoft Word
+- Microsoft Excel
 - Snap Programming
+- Git and GitHub

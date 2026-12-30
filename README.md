@@ -15,3 +15,8 @@ This repository contains my ICT lab assignments and practical work
 - Microsoft Excel
 - Snap Programming
 - Git and GitHub
+
+## Hobbies
+ - Reading
+- Travelling
+- Learning new skills
